@@ -76,6 +76,19 @@ pool/ph803w2/
 - pool/ph803w2/status
 - pool/ph803w2/last_update
 
+---
+
+## 🧠 Optional JSON Payload 
+
+```bash
+{
+"ph": 7.07,
+"orp": 745,
+"temperature": 24.8,
+"status": "online",
+"timestamp": "2026-04-19T18:45:00Z"
+}
+```
 
 ## 🔗 Links
 
