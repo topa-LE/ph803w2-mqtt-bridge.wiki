@@ -30,3 +30,8 @@ docker run -d \
   -e MQTT_PORT=1883 \
   -e PH803W2_HOST=192.168.178.163 \
   topale707/ph803w2-mqtt-bridge:latest
+
+
+⚙️ Supported Architectures
+- amd64
+- arm64
