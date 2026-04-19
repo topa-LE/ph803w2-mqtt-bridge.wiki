@@ -4,7 +4,6 @@
 [![DOCKER PULLS](https://img.shields.io/docker/pulls/topale707/ph803w2-mqtt-bridge?label=DOCKER%20PULLS&style=for-the-badge)](https://hub.docker.com/r/topale707/ph803w2-mqtt-bridge)
 [![DOCKER STARS](https://img.shields.io/docker/stars/topale707/ph803w2-mqtt-bridge?label=DOCKER%20STARS&style=for-the-badge)](https://hub.docker.com/r/topale707/ph803w2-mqtt-bridge)
 [![GHCR](https://img.shields.io/badge/GHCR-ghcr.io%2Ftopa--le%2Fph803w2--mqtt--bridge-blue?style=for-the-badge)](https://ghcr.io/topa-le/ph803w2-mqtt-bridge)
-[![License](https://img.shields.io/github/license/topa-LE/ph803w2-mqtt-bridge?style=for-the-badge)](https://github.com/topa-LE/ph803w2-mqtt-bridge/blob/main/LICENSE)
 
 ---
 
