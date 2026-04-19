@@ -45,6 +45,38 @@ This project follows Semantic Versioning:
 
 ---
 
+## 📡 MQTT Topic Structure
+
+The bridge publishes all data under the configured base topic:
+
+```bash
+<MQTT_TOPIC>/
+pool/ph803w2/
+```
+
+---
+
+## 📊 Published Topics
+
+| Topic                              | Description           | Unit |
+|------------------------------------|-----------------------|------|
+| `<MQTT_TOPIC>/ph`                  | Measured pH value     | pH   |
+| `<MQTT_TOPIC>/orp`                 | Redox / ORP value     | mV   |
+| `<MQTT_TOPIC>/temperature`         | Water temperature     | °C   |
+| `<MQTT_TOPIC>/status`              | Device status         | -    |
+| `<MQTT_TOPIC>/last_update`         | Last update timestamp | ISO 8601 |
+
+---
+
+## 🧾 Example Topics
+
+- pool/ph803w2/ph
+- pool/ph803w2/orp
+- pool/ph803w2/temperature
+- pool/ph803w2/status
+- pool/ph803w2/last_update
+
+
 🔗 Links
 
 - 🌐 Docker Hub: https://hub.docker.com/r/topale707/ph803w2-mqtt-bridge
