@@ -24,7 +24,7 @@ docker run -d \
   --restart unless-stopped \
   -e MQTT_HOST=192.168.178.100 \
   -e MQTT_PORT=1883 \
-  -e PH803W2_HOST=192.168.178.163 \
+  -e PH803W_IP=192.168.178.163 \
   topale707/ph803w2-mqtt-bridge:latest
 ```
 ---
