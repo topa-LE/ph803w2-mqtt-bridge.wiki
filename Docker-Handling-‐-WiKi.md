@@ -51,6 +51,6 @@ This project follows Semantic Versioning:
 
 🌐 Docker Hub: https://hub.docker.com/r/topale707/ph803w2-mqtt-bridge
 🧊 GHCR: https://ghcr.io/topa-le/ph803w2-mqtt-bridge
-📦 GitHub Repo: [https://github.com/topa-LE/ph803w2-mqtt-bridge](https://github.com/topa-LE/ph803w2-mqtt-bridge?utm_source=chatgpt.com)
+📦 GitHub Repo: [https://github.com/topa-LE/ph803w2-mqtt-bridge](https://github.com/topa-LE/ph803w2-mqtt-bridge)
 
 
