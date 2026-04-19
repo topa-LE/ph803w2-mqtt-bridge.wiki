@@ -29,13 +29,13 @@ docker run -d \
 ```
 ---
 
-⚙️ Supported Architectures
+## ⚙️ Supported Architectures
 - amd64
 - arm64
 
 ---
 
-🔖 Versioning
+## 🔖 Versioning
 
 This project follows Semantic Versioning:
 
@@ -77,7 +77,7 @@ pool/ph803w2/
 - pool/ph803w2/last_update
 
 
-🔗 Links
+## 🔗 Links
 
 - 🌐 Docker Hub: https://hub.docker.com/r/topale707/ph803w2-mqtt-bridge
 - 🧊 GHCR: https://ghcr.io/topa-le/ph803w2-mqtt-bridge
